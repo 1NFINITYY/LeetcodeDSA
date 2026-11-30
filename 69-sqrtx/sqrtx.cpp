@@ -11,15 +11,15 @@ public:
         int ans=0;
 
         while(low<=high){
-            double mid=low+((high-low)/2);
-            
-            double sq=x/mid;
+            int mid=low+((high-low)/2);
 
-            if(sq==mid){
+            long long sq=(long long) mid*mid;
+
+            if(sq==x){
                 return mid;
             }
 
-            if(sq>mid){
+            if(sq<x){
                 ans=mid;
                 low=mid+1;
             }
